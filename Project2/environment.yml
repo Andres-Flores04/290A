@@ -1,0 +1,16 @@
+name: project2
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.10.22
+  - numpy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - tqdm
+  - pip
+  - pip:
+      - mp-api
+      - matminer
