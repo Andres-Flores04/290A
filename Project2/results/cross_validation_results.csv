@@ -1,0 +1,3 @@
+Model,Features,CV_RMSE,CV_R2
+Linear Regression,141,0.7608,0.5742
+Neural Network,141,0.5089,0.8105
